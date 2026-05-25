@@ -1,0 +1,13 @@
+{
+  "scripts": {
+    "cy:open": "cypress open",
+    "test": "cypress run"
+  },
+  "devDependencies": {
+    "@faker-js/faker": "^9.9.0",
+    "cypress-xpath": "^2.0.1"
+  },
+  "dependencies": {
+    "cypress": "^13.14.2"
+  }
+}

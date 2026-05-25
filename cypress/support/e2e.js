@@ -1,0 +1,2 @@
+//Não é uma boa prática usar Xpath no entanto o projeto não contém seletores únicos em seus componentes, e o cypress tem dificuldade de encontrar os componentes nessas circunstâncias, por isso a necessidade de usar o Xpath para encontrar os elementos.
+import 'cypress-xpath';
